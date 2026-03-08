@@ -1,0 +1,479 @@
+# Annclare2
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ann Clare's Spice World 🌶️</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{
+  margin:0;
+  font-family:'Roboto', sans-serif;
+  background: linear-gradient(135deg,#f9f1e7,#ffe5b4);
+  color:#333;
+  overflow-x:hidden;
+}
+header{
+  text-align:center;
+  padding:50px 20px;
+  background:#ff6347;
+  color:white;
+}
+header h1{
+  font-family:'Pacifico', cursive;
+  font-size:48px;
+  margin:0;
+}
+header p{
+  font-size:20px;
+  margin-top:10px;
+}
+button{
+  padding:12px 25px;
+  background:#ff4500;
+  border:none;
+  border-radius:12px;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:20px;
+}
+.spice-float{
+  position:absolute;
+  animation:float linear infinite;
+  font-size:20px;
+}
+@keyframes float{
+  from{transform:translateY(100vh) rotate(0deg);opacity:1;}
+  to{transform:translateY(-50vh) rotate(360deg);opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ann Clare's Spice World 🌶️</h1>
+  <p>Something exciting is coming... Can you guess? 👀</p>
+  <button onclick="reveal()">Tap to Reveal</button>
+</header>
+
+<script>
+// Floating spices animation
+for(let j=0;j<20;j++){
+  let spice=document.createElement("div");
+  spice.className="spice-float";
+  spice.innerHTML="🌶️";
+  spice.style.left=Math.random()*100+"vw";
+  spice.style.animationDuration=(5+Math.random()*5)+"s";
+  spice.style.fontSize=(16+Math.random()*20)+"px";
+  document.body.appendChild(spice);
+}
+
+// placeholder reveal function (we'll continue in half 2)
+function reveal(){
+  alert("Next half coming!");
+}
+</script><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Spice Surprise</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(120deg, #f8e1d4, #f6d365);
+        color: #333;
+        overflow-x: hidden;
+    }
+
+    .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: url('https://images.unsplash.com/photo-1598514982873-d08b78f98f47?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+        color: #fff;
+    }
+
+    .hero h1 {
+        font-size: 3em;
+        margin: 0.5em 0;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        animation: fadeIn 2s ease forwards;
+    }
+
+    .hero p {
+        font-size: 1.5em;
+        margin: 0.5em 0 2em 0;
+        opacity: 0;
+        animation: fadeIn 2s 1s forwards;
+    }
+
+    @keyframes fadeIn {
+        to { opacity: 1; }
+    }
+
+    .guess-btn {
+        padding: 1em 2em;
+        font-size: 1.2em;
+        border: none;
+        border-radius: 50px;
+        background: #ff6f61;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        transition: transform 0.2s, background 0.3s;
+    }
+
+    .guess-btn:hover {
+        transform: scale(1.1);
+        background: #ff3b2f;
+    }
+
+    .reveal-section {
+        display: none;
+        padding: 5em 2em;
+        text-align: center;
+        background: #fff7ed;
+    }
+
+    .reveal-section h2 {
+        font-size: 2.5em;
+        margin-bottom: 0.5em;
+        color: #b85c38;
+    }
+
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2em;
+        margin-top: 2em;
+    }
+
+    .product {
+        background: #fff3e0;
+        padding: 1em;
+        border-radius: 15px;
+        width: 200px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+        cursor: pointer;
+    }
+
+    .product:hover {
+        transform: scale(1.05);
+        background: #ffd6b0;
+    }
+
+    .product img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .riddle {
+        margin-top: 3em;
+        font-size: 1.3em;
+        color: #6b3e26;
+    }
+
+    .footer {
+        text-align: center;
+        padding: 2em;
+        background: #f6d365;
+        font-size: 1em;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Hero / Teaser -->
+<section class="hero">
+    <h1>🔥 Something spicy is coming… 🔥</h1>
+    <p>Can you guess who’s behind it?</p>
+    <button class="guess-btn" onclick="reveal()">Take a guess!</button>
+</section>
+
+<!-- Reveal Section -->
+<section class="reveal-section" id="reveal">
+    <h2>Meet Ann Clare!</h2>
+    <p>The mastermind behind Uma Spices & Pilau Masala 🌶️</p>
+    <div class="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1608750311172-3c3f9b04b8d4?auto=format&fit=crop&w=500&q=60" alt="Uma Spices">
+            <h3>Uma Spices</h3>
+            <p>Bring life to your dishes!</p>
+        </div>
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1612392061780-f69c6c6d5566?auto=format&fit=crop&w=500&q=60" alt="Pilau Masala">
+            <h3>Pilau Masala</h3>
+            <p>The secret to perfect pilau every time.</p>
+        </div>
+    </div>
+
+    <div class="riddle">
+        <p>Riddle: I make your meals dance with flavor… Who am I? 🕵️‍♂️</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    Crafted with love for the spice family 🌶️
+</footer>
+
+<script>
+function reveal() {
+    document.getElementById('reveal').style.display = 'block';
+    window.scrollTo({ top: document.getElementById('reveal').offsetTop, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html><!-- Third Part: Mini Quiz / Extra Fun -->
+<section class="quiz-section" id="quiz" style="padding:5em 2em; text-align:center; background:#ffe6d9;">
+    <h2 style="font-size:2em; color:#b85c38;">Can You Guess the Spice?</h2>
+    <p style="font-size:1.2em; color:#6b3e26; margin-bottom:2em;">Answer the riddle to unlock a surprise!</p>
+    
+    <p style="font-size:1.1em; color:#333;">Riddle: I make your rice golden, your stew aromatic, and your food dance with flavor. Who am I?</p>
+    
+    <input type="text" id="quizAnswer" placeholder="Type your guess here..." 
+           style="padding:0.7em 1em; font-size:1em; border-radius:10px; border:1px solid #ccc; margin-top:1em;">
+    <br><br>
+    <button onclick="checkAnswer()" 
+            style="padding:1em 2em; font-size:1.1em; border:none; border-radius:50px; background:#ff6f61; color:#fff; cursor:pointer;">Submit</button>
+    
+    <p id="quizResult" style="margin-top:1.5em; font-size:1.2em; color:#b85c38;"></p>
+</section>
+
+<script>
+function checkAnswer() {
+    const answer = document.getElementById('quizAnswer').value.toLowerCase().trim();
+    const result = document.getElementById('quizResult');
+    
+    if(answer === "pilau masala" || answer === "uma spices" || answer === "spices") {
+        result.innerHTML = "🎉 Correct! You unlocked the full secret of Ann Clare’s spices!";
+        // Optionally, scroll to reveal section again
+        document.getElementById('reveal').style.display = 'block';
+        window.scrollTo({ top: document.getElementById('reveal').offsetTop, behavior: 'smooth' });
+    } else {
+        result.innerHTML = "❌ Not quite… try again!";
+    }
+}
+</script><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Spice Surprise</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(120deg, #f8e1d4, #f6d365);
+        color: #333;
+        overflow-x: hidden;
+    }
+
+    /* Hero / Teaser */
+    .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: url('https://images.unsplash.com/photo-1598514982873-d08b78f98f47?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+        color: #fff;
+    }
+
+    .hero h1 {
+        font-size: 3em;
+        margin: 0.5em 0;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        animation: fadeIn 2s ease forwards;
+    }
+
+    .hero p {
+        font-size: 1.5em;
+        margin: 0.5em 0 2em 0;
+        opacity: 0;
+        animation: fadeIn 2s 1s forwards;
+    }
+
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    .guess-btn {
+        padding: 1em 2em;
+        font-size: 1.2em;
+        border: none;
+        border-radius: 50px;
+        background: #ff6f61;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        transition: transform 0.2s, background 0.3s;
+    }
+
+    .guess-btn:hover {
+        transform: scale(1.1);
+        background: #ff3b2f;
+    }
+
+    /* Reveal Section */
+    .reveal-section {
+        display: none;
+        padding: 5em 2em;
+        text-align: center;
+        background: #fff7ed;
+    }
+
+    .reveal-section h2 {
+        font-size: 2.5em;
+        margin-bottom: 0.5em;
+        color: #b85c38;
+    }
+
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2em;
+        margin-top: 2em;
+    }
+
+    .product {
+        background: #fff3e0;
+        padding: 1em;
+        border-radius: 15px;
+        width: 200px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+        cursor: pointer;
+    }
+
+    .product:hover {
+        transform: scale(1.05);
+        background: #ffd6b0;
+    }
+
+    .product img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .riddle {
+        margin-top: 3em;
+        font-size: 1.3em;
+        color: #6b3e26;
+    }
+
+    /* Quiz Section */
+    .quiz-section input {
+        padding:0.7em 1em;
+        font-size:1em;
+        border-radius:10px;
+        border:1px solid #ccc;
+        margin-top:1em;
+    }
+
+    .quiz-section button {
+        padding:1em 2em;
+        font-size:1.1em;
+        border:none;
+        border-radius:50px;
+        background:#ff6f61;
+        color:#fff;
+        cursor:pointer;
+        margin-top:1em;
+    }
+
+    /* Footer */
+    .footer {
+        text-align: center;
+        padding: 2em;
+        background: #f6d365;
+        font-size: 1em;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Hero / Teaser -->
+<section class="hero">
+    <h1>🔥 Something spicy is coming… 🔥</h1>
+    <p>Can you guess who’s behind it?</p>
+    <button class="guess-btn" onclick="reveal()">Take a guess!</button>
+</section>
+
+<!-- Reveal Section -->
+<section class="reveal-section" id="reveal">
+    <h2>Meet Ann Clare!</h2>
+    <p>The mastermind behind Uma Spices & Pilau Masala 🌶️</p>
+    <div class="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1608750311172-3c3f9b04b8d4?auto=format&fit=crop&w=500&q=60" alt="Uma Spices">
+            <h3>Uma Spices</h3>
+            <p>Bring life to your dishes!</p>
+        </div>
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1612392061780-f69c6c6d5566?auto=format&fit=crop&w=500&q=60" alt="Pilau Masala">
+            <h3>Pilau Masala</h3>
+            <p>The secret to perfect pilau every time.</p>
+        </div>
+    </div>
+
+    <div class="riddle">
+        <p>Riddle: I make your meals dance with flavor… Who am I? 🕵️‍♂️</p>
+    </div>
+</section>
+
+<!-- Quiz Section -->
+<section class="quiz-section" id="quiz" style="padding:5em 2em; text-align:center; background:#ffe6d9;">
+    <h2 style="font-size:2em; color:#b85c38;">Can You Guess the Spice?</h2>
+    <p style="font-size:1.2em; color:#6b3e26; margin-bottom:2em;">Answer the riddle to unlock a surprise!</p>
+    
+    <p style="font-size:1.1em; color:#333;">Riddle: I make your rice golden, your stew aromatic, and your food dance with flavor. Who am I?</p>
+    
+    <input type="text" id="quizAnswer" placeholder="Type your guess here...">
+    <br><br>
+    <button onclick="checkAnswer()">Submit</button>
+    
+    <p id="quizResult" style="margin-top:1.5em; font-size:1.2em; color:#b85c38;"></p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    Crafted with love for the spice family 🌶️
+</footer>
+
+<script>
+function reveal() {
+    document.getElementById('reveal').style.display = 'block';
+    window.scrollTo({ top: document.getElementById('reveal').offsetTop, behavior: 'smooth' });
+}
+
+function checkAnswer() {
+    const answer = document.getElementById('quizAnswer').value.toLowerCase().trim();
+    const result = document.getElementById('quizResult');
+    
+    if(answer === "pilau masala" || answer === "uma spices" || answer === "spices") {
+        result.innerHTML = "🎉 Correct! You unlocked the full secret of Ann Clare’s spices!";
+        document.getElementById('reveal').style.display = 'block';
+        window.scrollTo({ top: document.getElementById('reveal').offsetTop, behavior: 'smooth' });
+    } else {
+        result.innerHTML = "❌ Not quite… try again!";
+    }
+}
+</script>
+
+</body>
+</html>
